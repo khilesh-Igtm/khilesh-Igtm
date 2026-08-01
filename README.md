@@ -112,16 +112,6 @@ Developed multiple enterprise features including:
 
 ---
 
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=khilesh-Igtm&theme=tokyonight&no-frame=true&margin-w=15&row=1"/>
-
-</p>
-
----
-
 # 📚 Coding Profiles
 
 <p align="left">
