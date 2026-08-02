@@ -48,7 +48,7 @@
 ### Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
 </p>
 
 ---
