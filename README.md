@@ -1,31 +1,26 @@
 <h1 align="center">Hi 👋, I'm Khilesh Bhakuni</h1>
-<h3 align="center">Software Developer | React • Next.js • Node.js • TypeScript</h3>
+
+<h3 align="center">
+Software Engineer | React | Next.js | Node.js | TypeScript
+</h3>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=khilesh-Igtm">
-    <img src="https://komarev.com/ghpvc/?username=khilesh-Igtm&label=Profile%20Views&color=0e75b6&style=flat" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/khilesh-Igtm">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=650&lines=Software+Developer;React+%7C+Next.js+%7C+Node.js;Always+Learning+Something+New+🚀" />
-  </a>
+Building scalable web applications with modern JavaScript technologies.
 </p>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 💼 Software Developer with **2+ years of experience**
-- 🚀 Building scalable SaaS applications using **React, Next.js, TypeScript and Node.js**
-- 🌱 Currently exploring **AI Engineering, System Design & Embedded Systems**
-- 💡 Passionate about clean architecture, performance optimization and problem solving
-- ⚡ Regularly solving LeetCode and building side projects
+- 💼 Software Engineer with **2+ years of professional experience**
+- 🚀 Experienced in building scalable SaaS applications using **React, Next.js, TypeScript, Node.js, Express.js, MongoDB and PostgreSQL**
+- 🌱 Currently learning **AI Engineering, System Design and Embedded Systems**
+- 💡 Passionate about building high-quality software, solving complex problems and writing clean, maintainable code
+- 📚 Regularly solving **Data Structures & Algorithms** problems on LeetCode
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 ### Languages
 
@@ -45,56 +40,61 @@
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,prisma" />
 </p>
 
-### Tools & Platforms
+### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
 </p>
 
 ---
 
-# 🚀 Current Focus
+## 🚀 Featured Projects
 
-- 📌 Building production-grade SaaS applications
-- 🤖 Learning AI-powered development
-- 💻 Solving Data Structures & Algorithms
-- 🌍 Contributing to Open Source
+### 🎯 Jersey Customization Platform
 
----
+**Tech Stack:** React, Node.js, Express.js, MongoDB
 
-# ⭐ Featured Projects
-
-## 🎯 Jersey Customization Platform
-
-- Dynamic jersey designer
+- Interactive jersey customization
 - JWT Authentication
-- MERN Stack
-- Responsive UI
+- Admin dashboard
+- Fully responsive UI
 
 ---
 
-## 🚀 Website Migration & Optimization
+### 🚀 Website Migration & Optimization
 
-- Built with Next.js
-- Redis caching
-- WordPress API Integration
-- SEO & Performance Optimization
+**Tech Stack:** Next.js, Redis, WordPress API
+
+- Migrated legacy website to Next.js
+- Implemented Redis caching
+- SEO optimization
+- Improved application performance
 
 ---
 
-## 📅 SaaS Platform
+### 📅 SaaS Platform
 
-Developed multiple enterprise features including:
+Developed enterprise-level features including:
 
 - Accelerator Programs
 - Event Management
-- Role-Based Access
+- Role-Based Access Control
 - Timezone-aware Scheduling
 - Admin Dashboard
 
 ---
 
-# 📈 GitHub Stats
+## 🌱 Currently Exploring
+
+- AI Engineering
+- Large Language Models (LLMs)
+- System Design
+- Embedded Systems
+- Open Source Contributions
+
+---
+
+## 📈 GitHub Stats
 
 <p align="center">
 
@@ -112,19 +112,21 @@ Developed multiple enterprise features including:
 
 ---
 
-# 📚 Coding Profiles
+## 💻 Coding Profiles
 
-<p align="left">
+<p>
 
-- 💻 LeetCode: [https://leetcode.com/khilesh](https://leetcode.com/u/khilesh7/)
+<a href="https://leetcode.com/u/khilesh7/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 
 </p>
 
 ---
 
-# 📫 Connect With Me
+## 📫 Connect with Me
 
-<p align="left">
+<p>
 
 <a href="mailto:khileshsingh5678@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -137,19 +139,5 @@ Developed multiple enterprise features including:
 <a href="https://github.com/khilesh-Igtm">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<a href="https://twitter.com/nebula8508">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-*"Code. Learn. Build. Repeat."*
 
 </p>
