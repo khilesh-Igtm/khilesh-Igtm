@@ -1,49 +1,50 @@
 <h1 align="center">Hi 👋, I'm Khilesh Bhakuni</h1>
 
 <h3 align="center">
-Software Engineer | React | Next.js | Node.js | TypeScript
+  Software Engineer | Applied AI, Agentic Systems & RAG | Full-Stack
 </h3>
 
 <p align="center">
-Building scalable web applications with modern JavaScript technologies.
+  Building production-ready Agentic AI workflows, Retrieval-Augmented Generation (RAG) pipelines, and scalable full-stack applications.
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 💼 Software Engineer with **2+ years of professional experience**
-- 🚀 Experienced in building scalable SaaS applications using **React, Next.js, TypeScript, Node.js, Express.js, MongoDB and PostgreSQL**
-- 🌱 Currently learning **AI Engineering, System Design and Embedded Systems**
-- 💡 Passionate about building high-quality software, solving complex problems and writing clean, maintainable code
-- 📚 Regularly solving **Data Structures & Algorithms** problems on LeetCode
+- 💼 Software Engineer with **3+ years of professional experience** building scalable backend and full-stack systems
+- 🤖 Specializing in **Applied AI, Agentic Workflows, and RAG pipelines** using **LangGraph, LangChain, MCP, Qdrant, and ChromaDB**
+- ⚡ Architecting asynchronous AI & SaaS backends with **Python, FastAPI, Node.js, TypeScript, PostgreSQL, Redis, and Celery**
+- 🛠️ Experienced in deploying containerized microservices with **Docker** and building modern interfaces with **Next.js & React**
+- 📚 Regularly practicing **Data Structures & Algorithms** and System Design
 
 ---
 
-## 🛠️ Tech Stack
+## 🧠 AI & Engineering Stack
+
+### AI, Agents & RAG
+- **Frameworks & Protocols:** LangChain, LangGraph, Model Context Protocol (MCP)
+- **Vector Databases & Embeddings:** Qdrant, ChromaDB, Gemini Embeddings, `mxbai-embed-large`
+- **Models & Inference:** Gemini API, Groq, Ollama (Local LLMs)
 
 ### Languages
-
 <p>
-<img src="https://skillicons.dev/icons?i=js,ts,java,python" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,postgres" />
+</p>
+
+### Backend & Infrastructure
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,redis,prisma,docker,aws" />
 </p>
 
 ### Frontend
-
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,prisma" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,redux,html,css" />
 </p>
 
 ### Tools
-
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,linux" />
 </p>
 
 ---
