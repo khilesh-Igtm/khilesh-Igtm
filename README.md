@@ -49,50 +49,23 @@
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured AI & Full-Stack Projects
 
-### 🎯 Jersey Customization Platform
+### 🤖 Enterprise Knowledge AI (Multi-Service RAG Platform)
+- Built an end-to-end, API-driven Retrieval-Augmented Generation platform for querying enterprise documents with high precision.
+- **Tech Stack:** Python, FastAPI, Celery, Redis, PostgreSQL, Alembic, Qdrant Cloud, Gemini Embeddings, Next.js, TypeScript.
 
-**Tech Stack:** React, Node.js, Express.js, MongoDB
+### 🛠️ OpsPilot-AI (Agentic Operations Assistant)
+- Designed a containerized full-stack AI agent architecture featuring tool execution, health/readiness monitoring, and persistent state management.
+- **Tech Stack:** FastAPI, PostgreSQL, Alembic, Next.js, Docker Compose.
 
-- Interactive jersey customization
-- JWT Authentication
-- Admin dashboard
-- Fully responsive UI
+### 🔒 Local AI Document RAG Assistant
+- Engineered a privacy-first local document Q&A system with semantic chunking, vector retrieval, and Redis response caching.
+- **Tech Stack:** Python, FastAPI, LangChain, Ollama (`llama3.2`), ChromaDB, Redis, Docker Compose.
 
----
-
-### 🚀 Website Migration & Optimization
-
-**Tech Stack:** Next.js, Redis, WordPress API
-
-- Migrated legacy website to Next.js
-- Implemented Redis caching
-- SEO optimization
-- Improved application performance
-
----
-
-### 📅 SaaS Platform
-
-Developed enterprise-level features including:
-
-- Accelerator Programs
-- Event Management
-- Role-Based Access Control
-- Timezone-aware Scheduling
-- Admin Dashboard
-
----
-
-## 🌱 Currently Exploring
-
-- AI Engineering
-- Large Language Models (LLMs)
-- System Design
-- Embedded Systems
-- Open Source Contributions
-
+### ✨ PixiShot — Social Media Screenshot Beautifier
+- Built and deployed a fast web utility for creators to style and export clean social media screenshots.
+- **Live:** [pixishot.vercel.app](https://pixishot.vercel.app/) | **Tech Stack:** Next.js, TypeScript, Tailwind CSS.
 ---
 
 ## 📈 GitHub Stats
